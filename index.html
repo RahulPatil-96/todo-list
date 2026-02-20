@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="board">
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <div class="column-header">To Do</div>
+            <div class="task-list" id="todo" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task1">
+                    <strong>TODO DO</strong><br>TODO DO DOD OD
+                </div>
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task2">
+                    <strong>Finished</strong><br>Finished
+                </div>
+            </div>
+            <button class="add-btn" onclick="addTask('todo')">Add new <span>+</span></button>
+        </div>
+
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <div class="column-header">In Progress</div>
+            <div class="task-list" id="inprogress" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task3">
+                    <strong>todo2</strong><br>todo2 description
+                </div>
+            </div>
+            <button class="add-btn" onclick="addTask('inprogress')">Add new <span>+</span></button>
+        </div>
+
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <div class="column-header">Under Review</div>
+            <div class="task-list" id="underreview-1" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task4">
+                    <strong>todo3</strong><br>cvejbcieuhfan
+                </div>
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task5">
+                    <strong>prod todo</strong><br>this is prod todo
+                </div>
+            </div>
+            <button class="add-btn" onclick="addTask('underreview-1')">Add new <span>+</span></button>
+        </div>
+
+        <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+            <div class="column-header">Finished</div>
+            <div class="task-list" id="underreview-2" ondrop="drop(event)" ondragover="allowDrop(event)">
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task6">
+                    <strong>todo4</strong><br>werfcsscv
+                </div>
+                <div class="task" draggable="true" ondragstart="drag(event)" id="task7">
+                    <strong>testing todo</strong><br>final testing todo desc
+                </div>
+            </div>
+            <button class="add-btn" onclick="addTask('underreview-2')">Add new <span>+</span></button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
